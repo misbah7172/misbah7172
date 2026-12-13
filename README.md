@@ -2,7 +2,7 @@
 
 **Software Engineer | AI & Machine Learning | Full-Stack & Distributed Systems**
 
-Final-year Computer Science and Engineering undergraduate at United International University (UIU), with professional interests in artificial intelligence, distributed systems, robotics, and embedded/IoT engineering. Experienced in full-stack development with a solid foundation in data structures, algorithms, and software engineering practices, and committed to building reliable, well-documented, production-grade systems.
+I am Computer Science graduate from UIU who picks up new programming languages, tools, and technologies quickly—whether software or hardware. Through building real projects, fixing bugs, and adding features, I’ve learned how to jump into unfamiliar codebases fast, brainstorm fresh ideas, and find smart, simple ways to solve technical problems.
 
 ---
 
